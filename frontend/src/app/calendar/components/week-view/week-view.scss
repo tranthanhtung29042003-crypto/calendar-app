@@ -1,0 +1,43 @@
+.week-grid {
+  display: flex;
+  height: 100%;
+}
+
+.time-column {
+  width: 60px;
+  border-right: 1px solid #ddd;
+
+  div {
+    height: 60px;
+    font-size: 12px;
+    padding: 4px;
+  }
+}
+
+.days {
+  display: flex;
+  flex: 1;
+}
+
+.day-column {
+  flex: 1;
+  border-right: 1px solid #eee;
+  display: flex;
+  flex-direction: column;
+
+  .day-header {
+    text-align: center;
+    padding: 8px;
+    border-bottom: 1px solid #ddd;
+    background: #fafafa;
+  }
+
+  .slots {
+    flex: 1;
+
+    .slot {
+      height: 60px;
+      border-bottom: 1px solid #f0f0f0;
+    }
+  }
+}
