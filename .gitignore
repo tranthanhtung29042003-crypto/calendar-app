@@ -1,0 +1,8 @@
+.venv
+.vscode
+.idea
+env
+api/api/settings.py
+*.pyc
+*.log
+*.pot
