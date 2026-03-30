@@ -1,0 +1,281 @@
+/* HOST giữ nguyên */
+:host {
+  position: fixed;
+  top: 0;
+  right: 100%;
+  height: 100vh;
+  width: 100%; 
+  z-index: 9999;
+  pointer-events: none; // 🔥 tránh block click khi ẩn
+}
+
+/* PANEL CHÍNH */
+.panel {
+  position: absolute;
+  top: 0;
+  right: 0;
+
+  width: 100%;
+  height: 90%;
+
+  background: #fff;
+  box-shadow: -4px 0 12px rgba(0,0,0,0.1);
+
+  transform: translateX(100%);
+  transition: transform 0.3s ease;
+  border-radius: 15px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+
+  pointer-events: auto; // 🔥 bật lại khi có panel
+
+
+  .header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    h3 {
+      font-size: 16px;
+      font-weight: 600;
+    }
+
+    .close-btn {
+      border: none;
+      background: transparent;
+      cursor: pointer;
+      font-size: 16px;
+    }
+  }
+
+  .section {
+    margin-top: 16px;
+
+ 
+  
+
+    .card {
+      background: #eaf2ff;
+      border-radius: 10px;
+      padding: 12px;
+
+      .title {
+        display: flex;
+        justify-content: space-between;
+
+        h4 {
+          font-size: 26px;
+          font-weight: 600;
+        }
+      }
+
+      .location {
+        font-size: 13px;
+        margin: 4px 0;
+      }
+
+      .info {
+        display: flex;
+        gap: 10px;
+        font-size: 16px;
+        color: #555;
+      }
+
+      .room {
+        font-size: 12px;
+        margin-top: 4px;
+      }
+    }
+
+    .attendee {
+      display: flex;
+      align-items: center;
+      margin-bottom: 10px;
+
+      .avatar {
+        width: 32px;
+        height: 32px;
+        border-radius: 50%;
+        background: #ccc;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 12px;
+        margin-right: 10px;
+      }
+
+      .info {
+        flex: 1;
+
+        .name {
+          font-size: 13px;
+          font-weight: 500;
+        }
+
+        .role {
+          font-size: 11px;
+          color: #888;
+        }
+      }
+
+      .status {
+        width: 10px;
+        height: 10px;
+        border-radius: 50%;
+        background: #ccc;
+
+        &.active {
+          background: #4caf50;
+        }
+      }
+    }
+
+    .doc {
+      display: flex;
+      align-items: center;
+      margin-bottom: 10px;
+
+      .file-icon {
+        margin-right: 10px;
+      }
+
+      .file-name {
+        font-size: 13px;
+      }
+
+      .file-size {
+        font-size: 11px;
+        color: #888;
+      }
+    }
+  }
+
+  .footer {
+    margin-top: auto;
+    display: flex;
+    gap: 10px;
+    padding: 15px;
+
+    .edit-btn {
+      flex: 1;
+      background: #1a73e8;
+      color: white;
+      border: none;
+      padding: 10px 15px 20px 15px;
+      height: 60px;
+      border-radius: 15px;
+      cursor: pointer;
+    }
+
+    .more-btn {
+      width: 40px;
+      border: none;
+      background: #ddd;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+  }
+}
+
+/* trạng thái mở */
+.panel.open {
+  transform: translateX(0);
+}
+
+
+
+
+
+
+/* header */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* title */
+.title {
+  font-size: 18px;
+  font-weight: 600;
+  color: #111827;
+}
+
+/* close button */
+.close-btn {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  border: none;
+  background: #f3f4f6;
+  cursor: pointer;
+  transition: 0.2s;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  &:hover {
+    background: #e5e7eb;
+  }
+}
+
+/* content */
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 16px;
+}
+
+/* field */
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+
+  label {
+    font-size: 12px;
+    color: #6b7280;
+  }
+
+  span {
+    font-size: 14px;
+    font-weight: 500;
+    color: #111827;
+  }
+}
+
+/* time */
+.time {
+  padding: 10px;
+  border-radius: 10px;
+  background: #f9fafb;
+  font-weight: 500;
+}
+
+/* actions */
+.actions {
+  margin-top: auto;
+  display: flex;
+  gap: 10px;
+
+  button {
+    flex: 1;
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    font-weight: 600;
+  }
+
+  .edit {
+    background: #2563eb;
+    color: white;
+  }
+
+  .delete {
+    background: #f3f4f6;
+  }
+}

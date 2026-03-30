@@ -1,10 +1,13 @@
 import { Routes } from '@angular/router';
-import { CalendarLayout } from './calendar/layout/calendar-layout/calendar-layout';
+import { CalendarPage } from './calendar/pages/calendar-page/calendar-page';
 
 export const routes: Routes = [
-{
+  {
     path: '',
-    component: CalendarLayout
+    component: CalendarPage
+  },
+  {
+    path: 'calendar',
+    component: CalendarPage
   }
-
 ];

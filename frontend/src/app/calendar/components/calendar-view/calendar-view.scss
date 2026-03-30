@@ -1,0 +1,48 @@
+:host {
+  display: block;
+  height: 100%;
+}
+
+/* fullcalendar */
+full-calendar {
+  display: block;
+  height: 100%;
+}
+
+/* header */
+::ng-deep .fc-toolbar-title {
+  font-size: 22px;
+  font-weight: 600;
+}
+
+/* button */
+::ng-deep .fc-button {
+  background: #f3f4f6;
+  border: none;
+  color: #374151;
+  border-radius: 8px;
+  padding: 6px 10px;
+}
+
+::ng-deep .fc-button-active {
+  background: #2563eb;
+  color: white;
+}
+
+/* event */
+::ng-deep .fc-event {
+  border-radius: 8px;
+  padding: 4px;
+  font-size: 13px;
+  border: none;
+}
+
+/* time grid */
+::ng-deep .fc-timegrid-slot {
+  height: 50px; // giống UI
+}
+
+/* current day */
+::ng-deep .fc-day-today {
+  background: #eff6ff;
+}

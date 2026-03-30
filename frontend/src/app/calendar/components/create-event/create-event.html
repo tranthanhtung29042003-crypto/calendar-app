@@ -1,0 +1,72 @@
+<div class="overlay" (click)="close.emit()"></div>
+
+<div class="modal" @slideIn>
+  <!-- HEADER -->
+  <div class="header">
+    <div>
+      <h2>New Orchestration</h2>
+      <p>Calendar Event Configuration</p>
+    </div>
+    <button (click)="close.emit()">✕</button>
+  </div>
+
+  <!-- FORM -->
+  <div class="form">
+    <label>EVENT TITLE</label>
+    <input placeholder="e.g. Q4 Strategic Architecture Review" />
+
+    <div class="row">
+      <div>
+        <label>START DATE & TIME</label>
+        <input type="datetime-local" />
+      </div>
+
+      <div>
+        <label>END DATE & TIME</label>
+        <input type="datetime-local" />
+      </div>
+    </div>
+
+    <!-- PARTICIPANTS -->
+    <label>PARTICIPANTS</label>
+    <div class="participants">
+      <span class="tag">john ✕</span>
+      <span class="tag">dane ✕</span>
+      <span class="tag add">+ ADD</span>
+    </div>
+
+    <!-- REMINDER -->
+    <label>REMINDERS</label>
+    <select>
+      <option>15 minutes before</option>
+    </select>
+
+    <!-- DESCRIPTION -->
+    <label>DESCRIPTION</label>
+    <textarea placeholder="Provide context or agenda..."></textarea>
+
+    <!-- 📂 DOCUMENT UPLOAD -->
+    <label>DOCUMENTS</label>
+    <div
+      class="upload-box"
+      (drop)="onDrop($event)"
+      (dragover)="onDragOver($event)"
+    >
+      <p>Kéo file vào đây hoặc click để chọn</p>
+      <input type="file" multiple (change)="onFileSelect($event)" />
+    </div>
+
+    <!-- FILE LIST -->
+    <div class="file-list">
+      <div class="file">
+        📄 name 
+      </div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <div class="footer">
+    <button class="cancel" (click)="close.emit()">Cancel</button>
+    <button class="save">Save Orchestration</button>
+  </div>
+</div>

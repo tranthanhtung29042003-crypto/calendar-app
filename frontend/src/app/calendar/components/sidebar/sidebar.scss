@@ -1,0 +1,103 @@
+
+.sidebar-container {
+  display: flex;
+  flex-direction: column;   
+  align-items: center;      
+  gap: 16px;               
+}
+.create-btn {
+  width: 100%;
+  padding: 12px;
+  height: 70px;
+  border-radius: 12px;
+  background-color: #2563eb;
+  font-weight: 600;
+  text-transform: none;
+  color: #eff6ff;
+  display: block;
+  margin: 0 auto; 
+  font-size: large;
+}
+
+.calendar-card {
+  width: 100%;
+  background: white;
+  border-radius: 16px;
+  padding: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+::ng-deep mat-calendar {
+  width: 100%;
+  max-width: 260px;
+  margin: 0 auto;
+  font-family: system-ui, sans-serif;
+}
+
+::ng-deep .mat-calendar-header {
+  padding: 8px 8px 4px;
+}
+
+::ng-deep .mat-calendar-period-button {
+  font-size: 14px;
+  font-weight: 600;
+  color: #111827;
+}
+
+::ng-deep .mat-calendar-previous-button,
+::ng-deep .mat-calendar-next-button {
+  color: #6b7280;
+}
+
+/* Fix màu calendar */
+::ng-deep .mat-calendar-body-selected {
+  background-color: #2563eb !important;
+  color: white !important;
+}
+::ng-deep .mat-calendar-table-header th {
+  font-size: 11px;
+  font-weight: 500;
+  color: #9ca3af;
+}
+/* Hover nhẹ */
+::ng-deep .mat-calendar-body-cell:hover {
+  background: #eff6ff;
+  border-radius: 50%;
+}
+
+.menu {
+  display: flex;
+  flex-direction: column;
+
+  width: 100%;
+  
+}
+
+/* ITEM */
+.menu-item {
+  padding: 10px 12px 10px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  color: #374151;
+  font-size: 20px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  height: 60px;
+  transition: all 0.2s ease; 
+
+  &:hover {
+    background: #eef2ff;
+  }
+}
+
+/* ACTIVE */
+.menu-item.active {
+  background: #e0e7ff;
+  color: #1d4ed8;
+  font-weight: 500;
+
+  border-left: 4px solid #2563eb; // 🔥 viền xanh
+
+  transform: translateX(4px); // 🔥 nổi nhẹ sang phải
+}

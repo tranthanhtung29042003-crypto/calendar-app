@@ -1,0 +1,62 @@
+.app {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* HEADER */
+app-header {
+  height: 64px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+/* LAYOUT 3 CỘT */
+.layout {
+  flex: 1;
+  display: grid;
+  grid-template-columns: 15% 85%;
+  overflow: hidden;
+}
+
+/* SIDEBAR */
+.sidebar {
+  border-right: 1px solid #e5e7eb;
+  padding: 16px;
+  background: #E2E8F0;
+  overflow-y: auto;
+}
+
+/* MAIN CALENDAR */
+.main {
+  padding: 16px;
+  overflow: hidden;
+}
+
+/* FULLCALENDAR FIX */
+full-calendar {
+  display: block;
+  height: 100%;
+}
+
+/* DETAIL PANEL */
+.detail {
+  position: fixed;
+  top: 64px; // chiều cao header
+  right: 0;
+
+  width: 450px;
+  height: calc(100vh - 64px);
+
+  background: #fff;
+  border-left: 1px solid #e5e7eb;
+
+  transform: translateX(100%); // ẩn
+  transition: transform 0.3s ease;
+
+  z-index: 1000;
+}
+
+/* khi mở */
+.detail.open {
+  transform: translateX(0);
+}

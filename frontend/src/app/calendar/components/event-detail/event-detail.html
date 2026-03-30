@@ -1,0 +1,67 @@
+<div class="panel" [class.open]="event">
+
+  <!-- Header -->
+  <div class="header">
+    <h1>Event  Details</h1>
+     <button class= "close-btn" (click)="close.emit()">X</button>
+  </div>
+
+  <!-- Selected Session -->
+  <div class="section">
+
+
+    <div class="card">
+      <div class="title">
+        <h4>{{ event.title }}</h4>
+        <span class="icon"><img src="https://img.icons8.com/?size=60&id=5eGrkjD0mALU&format=png&color=000000"></span>
+      </div>
+
+      <p class="location">Skyline Towers</p>
+
+      <div class="info">
+        <div>
+          <span><mat-icon>calendar_today</mat-icon></span> Oct 24, 2023</div>
+         <span><mat-icon>access_alarm</mat-icon></span>{{ event.start | date:'hh:mm a' }} – {{ event.end | date:'hh:mm a' }}
+      </div>
+
+      <div class="room">📍 Main Boardroom, Wing A</div>
+    </div>
+  </div>
+
+  <!-- Attendees -->
+  <div class="section">
+    <p class="label">ATTENDEES (4)</p>
+
+    <div class="attendee">
+      <div class="avatar">initials </div>
+
+      <div class="info">
+        <p class="name">name</p>
+        <p class="role">rol</p>
+      </div>
+
+      <!-- <div class="status" [class.active]="user.active"></div> -->
+    </div>
+  </div>
+
+  <!-- Documents -->
+  <div class="section">
+    <p class="label">DOCUMENTATION</p>
+
+    <div class="doc" >
+      <span class="file-icon">📄</span>
+
+      <div>
+        <p class="file-name">name </p>
+        <p class="file-size">doc.size<p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <div class="footer">
+    <button class="edit-btn">EDIT ENTRY</button>
+    <button class="more-btn">⋮</button>
+  </div>
+
+</div>

@@ -1,0 +1,32 @@
+<div class="app">
+
+  <!-- HEADER -->
+  <app-header></app-header>
+
+  <!-- BODY -->
+  <div class="layout">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+      <app-sidebar (dateChange)="onDateChange($event)"></app-sidebar>
+    </aside>
+
+    <!-- MAIN -->
+    <main class="main">
+     <app-calendar-view (eventClickOutput)="onEventClick($event)"></app-calendar-view>
+    </main>
+    
+
+
+    <!-- DETAIL -->
+    <section class="detail">
+     
+<app-event-detail
+  [event]="selectedEvent"
+  (close)="selectedEvent = null">
+</app-event-detail>
+    </section>
+
+  </div>
+
+</div>

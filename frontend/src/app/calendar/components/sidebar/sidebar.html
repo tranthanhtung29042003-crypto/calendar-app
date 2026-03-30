@@ -1,0 +1,40 @@
+<div class="sidebar-container">
+  
+
+  <!-- Calendar -->
+  <mat-card class="calendar-card">
+    <mat-calendar
+      [(selected)]="selectedDate"
+      (selectedChange)="onChange($event)">
+    </mat-calendar>
+  </mat-card>
+
+  <!-- Action -->
+  
+  <button mat-raised-button color="primary" class="create-btn" (click)="openModal()">
+    + Tạo lịch trình
+  </button>
+
+
+<div class="menu">
+  <div
+    class="menu-item"
+    [class.active]="activeMenu === 'global'"
+    (click)="setActive('global')">
+    📅 Lịch của tôi
+  </div>
+
+  <div
+    class="menu-item"
+    [class.active]="activeMenu === 'a'"
+    (click)="setActive('a')">
+    👥 Lịch nhóm
+  </div>
+
+ 
+</div>
+@if (isOpen()) {
+  <app-create-event (close)="closeModal()"></app-create-event>
+}
+</div>
+

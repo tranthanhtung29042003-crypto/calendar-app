@@ -1,0 +1,117 @@
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.3);
+}
+
+.modal {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+
+  background: #fff;
+  border-radius: 16px 16px 0 0;
+  padding: 20px;
+
+  max-height: 90vh;
+  overflow-y: auto;
+}
+
+/* HEADER */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  h2 {
+    margin: 0;
+  }
+
+  p {
+    font-size: 12px;
+    color: #6b7280;
+  }
+}
+
+/* FORM */
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+
+  label {
+    font-size: 12px;
+    color: #6b7280;
+  }
+
+  input, textarea, select {
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+  }
+
+  .row {
+    display: flex;
+    gap: 10px;
+  }
+}
+
+/* PARTICIPANTS */
+.participants {
+  display: flex;
+  gap: 6px;
+
+  .tag {
+    background: #e5e7eb;
+    padding: 6px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+  }
+
+  .add {
+    background: transparent;
+    border: 1px dashed #aaa;
+  }
+}
+
+/* UPLOAD */
+.upload-box {
+  border: 2px dashed #cbd5e1;
+  padding: 20px;
+  text-align: center;
+  border-radius: 10px;
+  position: relative;
+  cursor: pointer;
+
+  input {
+    position: absolute;
+    inset: 0;
+    opacity: 0;
+    cursor: pointer;
+  }
+}
+
+.file-list {
+  .file {
+    background: #f1f5f9;
+    padding: 8px;
+    border-radius: 6px;
+    margin-top: 6px;
+  }
+}
+
+/* FOOTER */
+.footer {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 16px;
+
+  .save {
+    background: #1d4ed8;
+    color: white;
+    padding: 10px 16px;
+    border-radius: 8px;
+  }
+}
